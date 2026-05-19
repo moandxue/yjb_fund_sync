@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">养基宝同步</string>
+    <string name="app_subtitle">理财通交易记录自动同步到养基宝</string>
+
+    <!-- 权限状态 -->
+    <string name="permission_status_title">权限状态</string>
+    <string name="accessibility_not_enabled">无障碍服务：未开启</string>
+    <string name="accessibility_enabled">无障碍服务：已开启</string>
+    <string name="overlay_not_enabled">悬浮窗权限：未授权</string>
+    <string name="overlay_enabled">悬浮窗权限：已授权</string>
+
+    <!-- 基金数据 -->
+    <string name="fund_data_title">基金数据</string>
+    <string name="fund_count_loading">基金数据加载中...</string>
+    <string name="fund_count_format">已同步 %d 条基金数据</string>
+    <string name="fund_count_empty">暂无基金数据，请先同步</string>
+
+    <!-- 按钮 -->
+    <string name="btn_authorize">授权</string>
+    <string name="btn_start_sync">开始同步到某宝</string>
+    <string name="btn_sync_funds">更新基金仓库</string>
+    <string name="btn_syncing_funds">更新中...</string>
+
+    <!-- 状态 -->
+    <string name="status_ready">准备就绪</string>
+
+    <!-- 无障碍服务 -->
+    <string name="accessibility_service_description">养基宝同步需要无障碍权限来自动操作养基宝App，完成基金交易记录的同步。</string>
+</resources>
